@@ -2,7 +2,7 @@
 𝑴𝒂𝒅𝒆 𝑩𝒚 𝒉𝒊𝒉𝒉𝒉𝒉
 
 A graphical tool to edit **AllPlayerVendors.sav** files for the game **Longvinter**.  
-This editor allows you to view and modify vendor data such as **Owner (EOS ID)**, **Item**, **Price**, and **Count**.  
+This editor allows you to view and modify vendor data such as **Owner (EOSID)**, **Item**, **Price**, and **Count**.  
 It uses `uesave.exe` internally to convert `.sav` ↔ `.json`.
 
 ---
@@ -14,7 +14,7 @@ It uses `uesave.exe` internally to convert `.sav` ↔ `.json`.
 - Side panel:
   - Edit selected rows
   - Bulk edit (selected rows or all rows)
-- Multi-language support (**English / Korean toggle**)
+- Multi-language support (**English / 한국어 toggle**)
 - Help dialog with usage instructions
 - Save As... support (choose output file and path)
 - Resizable UI (table + side panel)
